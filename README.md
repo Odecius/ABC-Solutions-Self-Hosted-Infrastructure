@@ -93,4 +93,4 @@ examples/   Guidance for future sanitized examples
 
 ## Security Disclosure Note
 
-This is a public, sanitized repository. Credentials, internal addresses, administrative ports, hostnames, private paths, backup destinations and detailed operational topology are intentionally excluded. Do not submit sensitive infrastructure information in issues or pull requests; follow [SECURITY.md](SECURITY.md).
+This is a public, sanitized repository. Credentials, internal addresses, administrative ports, hostnames, private paths, backup destinations and detailed operational topology are intentionally excluded. Internal audit commands, outputs, logs and operational transcripts are never copied here; public history describes what changed, why it changed and the validated result. Do not submit sensitive infrastructure information in issues or pull requests; follow [SECURITY.md](SECURITY.md).

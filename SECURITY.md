@@ -4,6 +4,8 @@
 
 Security-sensitive infrastructure details are intentionally excluded from this public repository. Do not publish credentials, addresses, administrative ports, private paths, internal hostnames, tunnel identifiers, connection strings, private topology or recovery material.
 
+Public documentation must not reproduce commands, terminal output, logs or step-by-step operational transcripts from internal audits. It should explain what was changed, why the change was necessary and what outcome was validated, using sanitized and non-operational language.
+
 ## Security principles
 
 - SSH uses public-key authentication; password authentication and direct root login are disabled.
